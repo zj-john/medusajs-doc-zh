@@ -14,14 +14,17 @@ pip install mkdocs-material
 
 ```bash
 mkdocs serve
+
+mkdocs serve --loglevel WARNING
+
 ```
 
-访问 http://localhost:8000 查看文档。
+访问 http://localhost:8081 查看文档。
 
 ### 构建生产版本
 
 ```bash
-mkdocs build
+mkdocs build --loglevel WARNING
 ```
 
 构建产物将输出到 `site/` 目录。

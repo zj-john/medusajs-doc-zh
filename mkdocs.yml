@@ -3,7 +3,7 @@ site_url: https://medusa-docs-cn.example.com
 site_description: Medusa v2 中文文档 - 面向开发者和业务人员的完整指南
 site_author: Medusa 中文社区
 
-dev_addr: 8081
+dev_addr: localhost:8081
 
 theme:
   name: material

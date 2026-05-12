@@ -15,8 +15,10 @@ pip install mkdocs-material
 ```bash
 mkdocs serve
 
-mkdocs serve --loglevel WARNING
+# 静默模式 只显示 ERROR及以上
+mkdocs serve -q
 
+mkdocs serve 2>&1 | grep -E "(ERROR|CRITICAL)"
 ```
 
 访问 http://localhost:8081 查看文档。
@@ -24,7 +26,7 @@ mkdocs serve --loglevel WARNING
 ### 构建生产版本
 
 ```bash
-mkdocs build --loglevel WARNING
+mkdocs build
 ```
 
 构建产物将输出到 `site/` 目录。

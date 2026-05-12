@@ -1,0 +1,174 @@
+site_name: Medusa 中文文档
+site_url: https://medusa-docs-cn.example.com
+site_description: Medusa v2 中文文档 - 面向开发者和业务人员的完整指南
+site_author: Medusa 中文社区
+
+theme:
+  name: material
+  language: zh
+  palette:
+    primary: indigo
+    accent: indigo
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - search.share
+
+nav:
+  - 首页: index.md
+  - 用户指南:
+    - 介绍: user-guide/index.md
+    - 产品管理:
+      - 产品概览: user-guide/products/overview.md
+      - 创建产品: user-guide/products/create.md
+      - 编辑产品: user-guide/products/edit.md
+      - 管理变体: user-guide/products/variants.md
+      - 管理分类: user-guide/products/categories.md
+      - 管理集合: user-guide/products/collections.md
+      - 导入产品: user-guide/products/import.md
+      - 导出产品: user-guide/products/export.md
+      - 创建多部件产品: user-guide/products/create/multi-part.md
+      - 创建套装产品: user-guide/products/create/bundle.md
+    - 订单管理:
+      - 订单概览: user-guide/orders/overview.md
+      - 管理订单详情: user-guide/orders/manage.md
+      - 支付管理: user-guide/orders/payments.md
+      - 发货管理: user-guide/orders/fulfillments.md
+      - 退货管理: user-guide/orders/returns.md
+      - 换货管理: user-guide/orders/exchanges.md
+      - 草稿订单: user-guide/orders/draft-orders.md
+      - 创建草稿订单: user-guide/orders/create.md
+      - 编辑订单项: user-guide/orders/edit.md
+      - 管理订单索赔: user-guide/orders/claims.md
+      - 导出订单: user-guide/orders/export.md
+    - 促销管理:
+      - 促销概览: user-guide/promotions/overview.md
+      - 创建促销: user-guide/promotions/create.md
+      - 管理促销: user-guide/promotions/manage.md
+      - 营销活动: user-guide/promotions/campaigns.md
+    - 库存管理:
+      - 库存概览: user-guide/inventory/overview.md
+      - 管理库存: user-guide/inventory/manage.md
+      - 库存预订: user-guide/inventory/reservations.md
+    - 客户管理:
+      - 客户概览: user-guide/customers/overview.md
+      - 管理客户: user-guide/customers/manage.md
+      - 管理客户组: user-guide/customers/groups.md
+    - 价格列表:
+      - 价格列表概览: user-guide/price-lists/overview.md
+      - 创建价格列表: user-guide/price-lists/create.md
+      - 管理价格列表: user-guide/price-lists/manage.md
+    - 忠诚度计划:
+      - 忠诚度概览: user-guide/loyalty/overview.md
+      - 礼品卡: user-guide/loyalty/gift-cards.md
+      - 礼品卡产品: user-guide/loyalty/gift-card-products.md
+      - 商店积分: user-guide/loyalty/store-credits.md
+      - 管理礼品卡: user-guide/loyalty/manage-gift-cards.md
+      - 管理商店积分: user-guide/loyalty/manage-store-credits.md
+      - 管理礼品卡产品: user-guide/loyalty/gift-card-products/manage.md
+    - 系统设置:
+      - 设置概览: user-guide/settings/overview.md
+      - 店铺设置: user-guide/settings/store.md
+      - 区域设置: user-guide/settings/regions.md
+      - 用户管理: user-guide/settings/users.md
+      - 邀请管理: user-guide/settings/invites.md
+      - 个人资料: user-guide/settings/profile.md
+      - 销售渠道: user-guide/settings/sales-channels.md
+      - 税务区域: user-guide/settings/tax-regions.md
+      - 产品类型: user-guide/settings/product-types.md
+      - 产品标签: user-guide/settings/product-tags.md
+      - 退货原因: user-guide/settings/return-reasons.md
+      - 退款原因: user-guide/settings/refund-reasons.md
+      - 翻译管理: user-guide/settings/translations.md
+      - 位置与配送: user-guide/settings/locations-and-shipping.md
+      - 开发者设置: user-guide/settings/developer.md
+      - 可发布API密钥: user-guide/settings/developer/publishable-api-keys.md
+      - 秘密API密钥: user-guide/settings/developer/secret-api-keys.md
+      - 工作流执行: user-guide/settings/developer/workflows.md
+      - 管理位置: user-guide/settings/locations-and-shipping/locations.md
+      - 配送配置文件: user-guide/settings/locations-and-shipping/shipping-profiles.md
+      - 配送选项类型: user-guide/settings/locations-and-shipping/shipping-option-types.md
+    - 使用技巧:
+      - 批量编辑器: user-guide/tips/bulk-editor.md
+      - 有效使用列表: user-guide/tips/lists.md
+      - 管理语言: user-guide/tips/language.md
+    - 账户管理:
+      - 重置密码: user-guide/reset-password.md
+  - 学习指南:
+    - 介绍: book/index.md
+    - 简介:
+      - 架构: book/introduction/architecture.md
+      - 从 v1 迁移到 v2: book/introduction/from-v1-to-v2.md
+    - 安装:
+      - 安装指南: book/installation/index.md
+      - 使用 Docker: book/installation/docker.md
+    - 基础概念:
+      - 管理后台: book/fundamentals/admin/index.md
+      - UI Widgets: book/fundamentals/admin/widgets.md
+      - UI Routes: book/fundamentals/admin/ui-routes.md
+      - 国际化翻译: book/fundamentals/admin/translations.md
+      - 路由配置: book/fundamentals/admin/routing.md
+      - 环境变量配置: book/fundamentals/admin/environment-variables.md
+      - API 路由: book/fundamentals/api-routes/index.md
+      - HTTP 方法: book/fundamentals/api-routes/http-methods.md
+      - 请求验证: book/fundamentals/api-routes/validation.md
+      - 工作流: book/fundamentals/workflows/index.md
+      - 工作流步骤: book/fundamentals/workflows/steps.md
+      - 工作流错误处理: book/fundamentals/workflows/error-handling.md
+      - 模块系统: book/fundamentals/modules/index.md
+      - 模块依赖: book/fundamentals/modules/dependencies.md
+      - 模块链接: book/fundamentals/module-links/index.md
+    - 自定义开发:
+      - 概述: book/customization/index.md
+      - 创建自定义功能: book/customization/custom-features.md
+    - 调试与测试:
+      - 概述: book/debugging-and-testing/index.md
+  - 资源文档:
+    - 介绍: resources/index.md
+    - 商业模块:
+      - 商业模块概述: resources/commerce-modules/index.md
+      - 产品模块: resources/commerce-modules/product.md
+      - 订单模块: resources/commerce-modules/order.md
+      - 购物车模块: resources/commerce-modules/cart.md
+      - 支付模块: resources/commerce-modules/payment.md
+      - 定价模块: resources/commerce-modules/pricing.md
+      - 客户模块: resources/commerce-modules/customer.md
+      - 区域模块: resources/commerce-modules/region.md
+      - 忠诚度模块: resources/commerce-modules/loyalty.md
+    - 解决方案:
+      - 解决方案概览: resources/recipes/index.md
+      - B2B 电商: resources/recipes/b2b.md
+    - 工具指南:
+      - Medusa CLI: resources/medusa-cli/index.md
+    - 故障排除:
+      - 故障排除指南: resources/troubleshooting/index.md
+      - 支付问题: resources/troubleshooting/payment.md
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.]+'
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/medusajs/medusa
+  version:
+    provider: mike
